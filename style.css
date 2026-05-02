@@ -158,7 +158,7 @@ a:hover {
     background-color: rgba(88, 166, 255, 0.1);
 }
 
-/* About */
+/* About & Details */
 .about-content {
     max-width: 800px;
 }
@@ -221,10 +221,14 @@ a:hover {
 }
 
 .skill-category {
-    background-color: #161b22;
+    background-color: #0d1117;
     padding: 2rem;
     border-radius: 8px;
     border: 1px solid #21262d;
+}
+
+.dark-bg .skill-category {
+    background-color: #161b22;
 }
 
 .skill-category h4 {
